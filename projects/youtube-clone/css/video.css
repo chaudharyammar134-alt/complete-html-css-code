@@ -1,0 +1,162 @@
+        .video-info-grid {
+            display: grid;
+            grid-template-columns: 50px 1fr;
+            align-items: start;
+        }
+            
+        .hoverpp {
+            position: absolute;
+
+
+
+        }
+         
+        
+        .thumbnail {
+            width: 100%;
+            margin-right: 15px;
+            vertical-align: top;
+            margin-bottom: 5px;
+       
+        }
+         
+             
+         
+        .pp {
+            vertical-align: top;
+            position: relative;
+            width: 50px;
+            z-index: 250;
+            
+
+        }
+        .channel-info {
+            position: absolute;
+            background-color: white;
+            top: 48px;
+            left: 0;
+            z-index: 300;
+            display: flex;
+            align-items: center;
+            width: 230px;
+            padding: 12px;
+            border-radius: 6px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.15s;
+            white-space: nowrap;
+            font-family: Roboto, Arial;
+        }
+
+        .pp:hover .channel-info {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .channel-info-logo {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .channel-info-name {
+            font-weight: 700;
+            font-size: 15px;
+            margin: 0 0 4px 0;
+            color: black;
+        }
+
+        .subscriber-count {
+            font-size: 13px;
+            margin: 0;
+            color: rgb(96, 96, 96);
+        }
+
+        .info {
+            width: auto;
+            min-width: 0;
+            vertical-align: top;
+            color: black;
+           
+        
+        }
+        
+       
+        
+        .author ,.stats {
+            margin: auto;
+            font-size: small;
+            color: black;
+           
+                    }
+                        .logo {
+                width: 40px;
+                height: 40px;
+                object-fit: cover;
+                border-radius: 50%;
+            }
+
+           .video-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            row-gap: 24px;
+            column-gap: 15px;
+            margin-top: 10px;
+
+           }
+
+           .div-element {
+            min-width: 0;
+           }
+
+           @media (max-width: 750px) {
+            .video-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+           @media (min-width: 751px) and (max-width: 999px) {
+            .video-grid {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+
+           @media (min-width: 1000px) {
+
+            .video-grid {
+                 grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+
+            
+        }
+
+        
+
+           .video-grid a,
+           .video-grid a:visited,
+           .video-grid a:hover,
+           .video-grid a:active {
+            display: block;
+            color: black;
+            text-decoration: none;
+           }
+
+           .video-grid a * {
+            text-decoration: none;
+           }
+       
+          .thumbnail-row {
+         position: relative;
+}
+
+    .video-class {
+    position: absolute;
+    background-color: black;
+    color: white;
+    bottom: 8px;
+    right: 5px;
+}

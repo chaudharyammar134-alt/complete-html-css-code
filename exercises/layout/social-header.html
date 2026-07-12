@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>flexnpos</title>
+    <style>
+
+ .cat {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  object-fit: cover;
+  
+}
+ .image {
+    padding-right: 10px;
+    padding-left: 50px;
+ }
+.left-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 50px;
+}
+.name-of-cat {
+    font-family: Roboto;
+    font-size: 20px;
+    display: flex;
+}
+
+
+    .right-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-right: 50px;
+    }
+
+    .A-button {
+       background-color: #1877F2;
+       font-weight: bold;
+       color: azure;
+       padding-right: 10px;
+       margin-right: 10px;
+       border-radius: 14px;
+       padding-bottom: 10px;
+       padding-left: 10px;
+       padding-top: 10px;
+       border-style: none;
+       font-size: large;
+
+
+    }
+    .M-button {
+         background-color: rgb(220, 222, 236);
+       font-weight: bold;
+       color: rgb(0, 0, 0);
+       padding-right: 10px;
+       margin-right: 10px;
+       border-radius: 14px;
+       padding-bottom: 10px;
+       padding-left: 10px;
+       padding-top: 10px;
+       border-style: none;
+       font-size: large;
+       
+    }
+
+
+    </style>
+    
+</head>
+<body >
+    <div style="position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+             height: 60px;
+            background-color: rgb(254, 255, 255);
+            display: flex;
+            justify-content: space-between;">
+
+        <div class="left-section">
+            <div class="image">
+                  <img class="cat" src="../../assets/images/cat.jpg">
+            </div>
+            <p class="name-of-cat">
+                oliver cat
+            </p>
+        </div>
+        <div class="right-section">
+           <button class="A-button">
+            add friend
+           </button>
+           <button class="M-button"> 
+            Message
+           </button>
+        </div>
+    </div>
+</body>
+</html>

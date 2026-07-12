@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID-CARD</title>
+    <style>
+          .id-card {
+       display: flex;
+       flex-direction: row;
+       border-width: 2px;
+       border-color: black;
+       height: 500px;
+       border-style: solid;
+
+       
+    }
+
+    .left-side {
+       flex: 1;
+       position: relative;
+       border-width: 1px;
+       border-color: black;
+       border-style: solid;
+       text-align: center;
+       font-size: small;
+       background-color: rgb(236, 184, 193);
+
+       
+       
+    }
+    .middle-one {
+           flex: 1;
+           border-width: 1px;
+           border-color: black;
+          border-style: solid;
+          background-color: blanchedalmond;
+          position: relative;
+
+    }
+    .right-section {
+         flex: 1;
+         border-width: 1px;
+         border-color: black;
+         border-style: solid;
+         background-color: rgb(201, 228, 240);
+    }
+        .roll-no {
+        vertical-align: top;
+        text-align: end;
+            
+    }
+        .logo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+
+    }
+    .signature-box {
+        position: absolute;
+        left: 30px;
+        bottom: 30px;
+        text-align: center;
+        display: inline-block;
+    }
+    .signature {
+        width: 120px;
+        border-bottom: 1px solid black;
+        padding-bottom: 4px;
+    }
+    .signature-box p {
+        margin: 4px 0 0;
+        font-size: 14px;
+    }
+    .psignature-box {
+       position: absolute;
+        right: 30px;
+        bottom: 30px;
+        text-align: center;
+        display: inline-block;
+    }
+    .psignature {
+         width: 120px;
+        border-bottom: 1px solid black;
+        padding-bottom: 4px;
+    }
+    
+    .psignature-box p {
+        margin: 4px 0 0;
+        font-size: 14px;
+    }
+    .ssstudent {
+       position: absolute;
+        left: 30px;
+        bottom: 30px;
+        text-align: center;
+        display: inline-block; 
+    }
+    .sstudent {
+        width: 120px;
+        border-bottom: 1px solid black;
+        padding-bottom: 4px;
+    }
+    .ssstudent p {
+         margin: 4px 0 0;
+         font-size: 14px;
+    }
+    .table-signature {
+  width: 80px;
+  height: 30px;
+  object-fit: contain;
+}
+
+    </style>
+    
+
+</head>
+<body>
+    <div class="id-card">
+        <div class="left-side">
+            <div style="width: fit-content;
+                height: fit-content;
+                border: 1px solid black;
+                font-size: 17px;
+                margin: 50px auto 0;
+                background-color: beige;">
+                2024-2025
+            </div>
+            <p style="text-align: start;
+                font-size: 17px;
+                padding-left: 30px;">
+                Serial No.<span style="font-weight: bold;
+                text-decoration: underline;">077</span>
+            </p>
+
+            <div style="border: 1px  black;
+                width: 3.5cm;
+                height: 4.5cm;
+                position: absolute;
+                top: 60%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                padding-bottom: 100px;">
+
+                <img class="logo" src="../../assets/images/srk..webp">      
+            </div>
+            <div class="signature-box">
+                <img class="signature" src="../../assets/images/srkS.webp">
+                <p>Register Signature</p>
+            </div>
+            <div class="psignature-box">
+                <img class="psignature" src="../../assets/images/karans.webp">
+                <p>principle's Signature</p>
+            </div>
+
+
+            </div>
+            <div class="middle-one">
+                <p class="roll-no">
+                    Roll no: <input style="width: fit-content;
+                    margin-right: 10px;"  type="tel" placeholder="enter roll number">
+                </p>
+                <p style="margin-left: 10px; margin-top: 50px;">
+                    full name(begnning with surname)
+                </p>
+                <input style="margin-left: 10px;
+                margin-top: 0px;
+                width: 200px;" type="text" placeholder="enter your full name">
+                <p style="margin-left: 10px;">
+                    COURSE:<input style="width: fit-content;
+                    margin-left: 10px;"  type="text" placeholder="enter your course name">
+                </p>
+                <p style="margin-left: 10px;">
+                    date of birth :<input style="width: fit-content;
+                    margin-left: 10px;"  type="date" placeholder="enter you DOB">
+                </p>
+                <p style="margin-left: 10px;">
+                local address:<input style="width: fit-content;
+                    margin-left: 10px;"  type="text" placeholder="enter your residential address">
+                </p>
+                <p style="margin-left: 10px;">
+                    tel no: <input style="width: fit-content;
+                     margin-left: 10px;"  type="tel" placeholder="enter tel number">
+                </p>
+                <p style="margin-left: 10px;">
+                    mobile no: <input style="width: fit-content;
+                     margin-left: 10px;"  type="tel" placeholder="enter tel number">
+                </p>
+                <p style="margin-left: 10px;">
+                    library card no: <input style="width: fit-content;
+                     margin-left: 10px;"  type="tel" placeholder="enter tel number">
+                </p>
+
+                <div class="ssstudent">
+                    <img class="sstudent" src="../../assets/images/srkS.webp">
+                    <p>student's signature</p>
+                </div>
+                
+                </div>
+                <div class="right-section">
+                    <p style="padding-left: 10px;">ACC No:
+                <input type="tel" placeholder="enter your account number">
+                    </p>
+                <p style="padding-left: 10px;">CATEGORY:
+                <input type="tel" placeholder="enter category">
+                <table style="margin-top: 40px;
+        
+                    width: 100%;
+                    height: 300px;
+                    text-align: center;
+                    border-collapse: collapse;
+                    background-color: beige;
+                    border-color: black;
+                    " border="1">
+                <tr>
+                    <th>Year</th>
+                    <th>Receipt no./Date</th>
+                    <th>Fees</th>
+                    <th style="color: rgb(0, 0, 0);">Signature</th>
+                </tr>
+                <tr>
+                    <td>
+                        F.E 2024
+                    </td>
+                    <td>241414</td>
+                    <td>160000</td>
+                    <td>
+                         <img class="table-signature" src="../../assets/images/images.webp">
+                    </td>
+                    </tr>
+                    <tr>
+                    <td>
+                        S.E 2025
+                    </td>
+                    <td>241414</td>
+                    <td>160000</td>
+                    <td>
+                         <img class="table-signature" src="../../assets/images/images.webp">
+                    </td>
+                    </tr>
+                    <tr>
+                    <td>
+                        T.E 2026
+                    </td>
+                    <td>241416</td>
+                    <td>160000</td>
+                    <td>
+                         <img class="table-signature" src="../../assets/images/images.webp">
+                    </td>
+                    </tr>
+                    <tr>
+                    <td>
+                        B.E 2027
+                    </td>
+                    <td>241417</td>
+                    <td>160000</td>
+                    <td>
+                         <img class="table-signature" src="../../assets/images/images.webp">
+                    </td>
+                    </tr>
+           </table>
+        </div>
+    </div>
+</body>
+</html>
+
